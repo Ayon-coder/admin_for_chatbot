@@ -1,0 +1,30 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+python-multipart
+
+# Firestore + Google Cloud
+firebase-admin
+google-cloud-firestore
+google-cloud-firestore-admin
+google-api-core
+google-auth
+google-auth-oauthlib
+
+# Google Gemini
+google-genai
+
+# GitHub API
+PyGithub
+
+# File parsing
+PyPDF2
+python-docx
+
+# Data & datetime
+pytz
+
+# Optional but recommended
+typing_extensions
+
